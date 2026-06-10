@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | CrimeGrid Infinite</title>
+  <meta
+    name="description"
+    content="CrimeGrid Infinite privacy policy: case progress, ads, consent, crash reports, and data stored on your device."
+  >
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f4f4;
+      --bg-accent:
+        linear-gradient(90deg, rgba(0, 0, 0, 0.045) 1px, transparent 1px),
+        linear-gradient(180deg, rgba(0, 0, 0, 0.045) 1px, transparent 1px);
+      --paper: rgba(255, 255, 255, 0.96);
+      --paper-strong: #ffffff;
+      --ink: #101010;
+      --ink-soft: #4d4d4d;
+      --line: #171717;
+      --shadow: #d0d0d0;
+      --accent: #000000;
+      --accent-soft: #eeeeee;
+      --link: #000000;
+      --max: 980px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f0f0f;
+        --bg-accent:
+          linear-gradient(90deg, rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+          linear-gradient(180deg, rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+        --paper: rgba(24, 24, 24, 0.96);
+        --paper-strong: #111111;
+        --ink: #f5f5f5;
+        --ink-soft: #b9b9b9;
+        --line: #f2f2f2;
+        --shadow: #000000;
+        --accent: #ffffff;
+        --accent-soft: #272727;
+        --link: #ffffff;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg-accent), var(--bg);
+      background-size: 34px 34px;
+      color: var(--ink);
+      font: 16px/1.65 "Avenir Next", "Segoe UI", Inter, Roboto, sans-serif;
+    }
+
+    a {
+      color: var(--link);
+      font-weight: 800;
+      text-decoration-thickness: 0.08em;
+      text-underline-offset: 0.18em;
+    }
+
+    .page {
+      width: min(calc(100% - 32px), var(--max));
+      margin: 0 auto;
+      padding: 28px 0 40px;
+    }
+
+    .hero,
+    .panel {
+      position: relative;
+      background: var(--paper);
+      border: 2px solid var(--line);
+      border-radius: 8px;
+      box-shadow: 0 10px 0 var(--shadow);
+    }
+
+    .hero {
+      overflow: hidden;
+      padding: 28px 24px 24px;
+      margin-bottom: 24px;
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: auto -30px -50px auto;
+      width: 220px;
+      height: 220px;
+      border-radius: 8px;
+      background:
+        linear-gradient(135deg, rgba(255,255,255,0.18), transparent 45%),
+        linear-gradient(45deg, rgba(0,0,0,0.08), transparent 55%);
+      transform: rotate(16deg);
+      pointer-events: none;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-logo {
+      width: 52px;
+      height: 52px;
+      object-fit: contain;
+      flex: 0 0 auto;
+      border: 2px solid var(--line);
+      border-radius: 8px;
+      background: #ffffff;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 16px 0 10px;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      line-height: 0.96;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      max-width: 58ch;
+      margin: 0;
+      color: var(--ink-soft);
+      font-size: 1.04rem;
+    }
+
+    .meta {
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      color: var(--ink-soft);
+      font-size: 0.92rem;
+    }
+
+    .meta span {
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.22);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    .panel {
+      padding: 22px 20px;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.15rem;
+      line-height: 1.15;
+    }
+
+    h3 {
+      margin: 22px 0 10px;
+      font-size: 1rem;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    li + li {
+      margin-top: 8px;
+    }
+
+    .stack {
+      display: grid;
+      gap: 18px;
+    }
+
+    .summary {
+      display: grid;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .summary-card {
+      padding: 14px 14px 13px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: var(--paper-strong);
+    }
+
+    .summary-card strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 0.95rem;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      gap: 8px;
+      padding: 6px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.22);
+    }
+
+    .lang-switch button {
+      border: 0;
+      border-radius: 6px;
+      padding: 8px 12px;
+      background: transparent;
+      color: var(--ink-soft);
+      font: inherit;
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+
+    .lang-switch button.active {
+      background: var(--paper-strong);
+      color: var(--accent);
+      box-shadow: inset 0 0 0 1px var(--line);
+    }
+
+    .footnote {
+      margin-top: 24px;
+      color: var(--ink-soft);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 860px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .page {
+        width: min(calc(100% - 20px), var(--max));
+        padding-top: 18px;
+      }
+
+      .hero,
+      .panel {
+        border-radius: 8px;
+      }
+
+      .hero {
+        padding: 22px 18px 18px;
+      }
+
+      .panel {
+        padding: 18px 16px;
+      }
+
+      .hero-top {
+        align-items: stretch;
+      }
+
+      .lang-switch {
+        width: 100%;
+        justify-content: space-between;
+      }
+
+      .meta span {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div class="hero-top">
+        <div class="brand">
+          <img class="brand-logo" src="assets/crimegrid-logo.png" alt="CrimeGrid Infinite logo">
+          <span class="badge">CrimeGrid Infinite</span>
+        </div>
+        <div class="lang-switch" aria-label="Language selector">
+          <button type="button" data-lang-btn="en">English</button>
+          <button type="button" data-lang-btn="es">Español</button>
+        </div>
+      </div>
+    </section>
+
+    <div data-lang-content="es" hidden>
+      <section class="hero">
+        <h1>Política de privacidad</h1>
+        <p class="subtitle">
+          Esta política explica qué información trata CrimeGrid Infinite, para qué se usa y qué servicios de terceros
+          intervienen cuando resuelves casos, colocas sospechosos y revisas pistas dentro del juego.
+        </p>
+        <div class="meta">
+          <span>Última actualización: 17 de abril de 2026</span>
+          <span>Aplicación Android: CrimeGrid Infinite</span>
+        </div>
+        <div class="summary">
+          <div class="summary-card">
+            <strong>Qué recoge la app</strong>
+            La app guarda casos, progreso, récords y preferencias en tu dispositivo.
+          </div>
+          <div class="summary-card">
+            <strong>Servicios de terceros</strong>
+            Se usan Google AdMob, el flujo de consentimiento de Google y Firebase Crashlytics.
+          </div>
+          <div class="summary-card">
+            <strong>Qué no hace la app</strong>
+            No requiere cuenta, no pide nombre ni correo y no sube tus tableros o soluciones a servidores propios.
+          </div>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <h2>1. Responsable</h2>
+          <p>
+            CrimeGrid Infinite es un juego de lógica e investigación para Android. Si necesitas contactar por un asunto
+            relacionado con privacidad, utiliza los datos de contacto publicados en la ficha de la aplicación en Google Play.
+          </p>
+
+          <h2>2. Datos que trata la app</h2>
+          <h3>Datos guardados localmente en tu dispositivo</h3>
+          <ul>
+            <li>Casos guardados, progreso de juego y estado del tablero.</li>
+            <li>Mejores tiempos, rachas y estadísticas básicas relacionadas con los casos resueltos.</li>
+            <li>Preferencias de la app, como idioma, sonido, accesibilidad o tema visual cuando estén disponibles.</li>
+            <li>Estado local de algunas funciones del juego, como pistas gratuitas o recompensas si aplica.</li>
+          </ul>
+
+          <h3>Datos tratados por servicios de terceros</h3>
+          <ul>
+            <li>Datos técnicos y publicitarios necesarios para mostrar anuncios mediante Google AdMob.</li>
+            <li>Opciones de consentimiento y privacidad gestionadas mediante la plataforma UMP de Google.</li>
+            <li>Información de errores y fallos técnicos mediante Firebase Crashlytics.</li>
+          </ul>
+
+          <h2>3. Finalidad del tratamiento</h2>
+          <ul>
+            <li>Permitir que el juego funcione correctamente y recordar tu progreso.</li>
+            <li>Mostrar anuncios en la versión con publicidad.</li>
+            <li>Gestionar el consentimiento cuando la normativa aplicable lo requiera.</li>
+            <li>Detectar y corregir fallos técnicos de la aplicación.</li>
+          </ul>
+
+          <h2>4. Datos que no solicitamos directamente</h2>
+          <p>
+            CrimeGrid Infinite no te pide crear una cuenta y no te solicita de forma directa nombre, direccion postal,
+            numero de telefono ni correo electronico dentro de la aplicacion.
+          </p>
+        </article>
+
+        <aside class="stack">
+          <section class="panel">
+            <h2>5. Publicidad y consentimiento</h2>
+            <p>
+              La app puede mostrar anuncios de Google AdMob, incluidos formatos de banner, interstitial y anuncios
+              bonificados para algunas funciones del juego, como obtener pistas o continuar una sesión cuando proceda.
+            </p>
+            <p>
+              Cuando la normativa aplicable lo exige, la app utiliza la plataforma de consentimiento de Google para
+              mostrar un mensaje de privacidad y registrar tus elecciones.
+            </p>
+            <p>
+              Puedes revisar mas informacion sobre la privacidad de Google aqui:
+              <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.
+            </p>
+          </section>
+
+          <section class="panel">
+            <h2>6. Crashlytics</h2>
+            <p>
+              La app usa Firebase Crashlytics para recibir informes de fallos y errores tecnicos. Esto ayuda a mejorar
+              la estabilidad del juego.
+            </p>
+            <p>
+              Crashlytics puede procesar identificadores tecnicos, estado del dispositivo e informacion del fallo para
+              diagnosticar el problema.
+            </p>
+            <p>
+              Mas informacion:
+              <a
+                href="https://firebase.google.com/docs/crashlytics"
+                rel="noopener noreferrer"
+                target="_blank"
+              >Firebase Crashlytics</a>.
+            </p>
+          </section>
+
+          <section class="panel">
+            <h2>7. Almacenamiento y conservacion</h2>
+            <p>
+              El progreso y las preferencias del juego se almacenan localmente en tu dispositivo mientras mantengas la
+              aplicacion instalada o hasta que elimines los datos de la app.
+            </p>
+            <p>
+              Los datos tratados por servicios de terceros se conservan conforme a las politicas y plazos definidos por
+              dichos proveedores.
+            </p>
+          </section>
+
+          <section class="panel">
+            <h2>8. Menores y categorias de anuncios</h2>
+            <p>
+              La configuracion publicitaria del juego intenta limitar categorias sensibles, pero la entrega de anuncios
+              depende de plataformas externas y no puede garantizar un filtrado absoluto en todos los casos.
+            </p>
+          </section>
+        </aside>
+      </section>
+
+      <section class="panel" style="margin-top: 18px;">
+        <h2>9. Tus opciones</h2>
+        <ul>
+          <li>Puedes borrar los datos de la app desde los ajustes de Android.</li>
+          <li>Puedes desinstalar la aplicacion en cualquier momento.</li>
+          <li>
+            Si Google muestra opciones de privacidad o consentimiento en tu region, podras gestionarlas desde la propia
+            app cuando esten disponibles.
+          </li>
+        </ul>
+
+        <h2>10. Cambios en esta politica</h2>
+        <p>
+          Esta politica puede actualizarse para reflejar cambios en CrimeGrid Infinite, en sus proveedores tecnicos o en
+          requisitos legales. La version vigente sera la publicada en esta pagina.
+        </p>
+
+        <p class="footnote">
+          Referencias utiles: Google AdMob, Google User Messaging Platform (UMP) y Firebase Crashlytics.
+        </p>
+      </section>
+    </div>
+
+    <div data-lang-content="en">
+      <section class="hero">
+        <h1>Privacy Policy</h1>
+        <p class="subtitle">
+          This policy explains what information CrimeGrid Infinite processes, how it is used, and which third-party
+          services are involved when you solve cases, place suspects, and review clues in the game.
+        </p>
+        <div class="meta">
+          <span>Last updated: April 17, 2026</span>
+          <span>Android app: CrimeGrid Infinite</span>
+        </div>
+        <div class="summary">
+          <div class="summary-card">
+            <strong>What the app stores</strong>
+            The app stores cases, progress, best times, and preferences on your device.
+          </div>
+          <div class="summary-card">
+            <strong>Third-party services</strong>
+            The app uses Google AdMob, Google's consent flow, and Firebase Crashlytics.
+          </div>
+          <div class="summary-card">
+            <strong>What the app does not do</strong>
+            It does not require an account, does not ask for your name or email, and does not upload your boards or solutions to our own servers.
+          </div>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <h2>1. Controller</h2>
+          <p>
+            CrimeGrid Infinite is a mystery logic game for Android. If you need to contact us about a privacy-related
+            matter, please use the contact details published on the app listing in Google Play.
+          </p>
+
+          <h2>2. Data processed by the app</h2>
+          <h3>Data stored locally on your device</h3>
+          <ul>
+            <li>Saved cases, gameplay progress, and board state.</li>
+            <li>Best times, streaks, and basic statistics related to solved cases.</li>
+            <li>App preferences, such as language, sound, accessibility, or visual theme when available.</li>
+            <li>Local state for some gameplay features, such as free hints or rewards when applicable.</li>
+          </ul>
+
+          <h3>Data processed by third-party services</h3>
+          <ul>
+            <li>Technical and advertising data required to display ads through Google AdMob.</li>
+            <li>Consent and privacy choices managed through Google's UMP platform.</li>
+            <li>Crash and technical error information through Firebase Crashlytics.</li>
+          </ul>
+
+          <h2>3. Purpose of processing</h2>
+          <ul>
+            <li>To make the game work properly and remember your progress.</li>
+            <li>To show ads in the ad-supported version.</li>
+            <li>To manage consent when required by applicable law.</li>
+            <li>To detect and fix technical problems in the application.</li>
+          </ul>
+
+          <h2>4. Data we do not directly request</h2>
+          <p>
+            CrimeGrid Infinite does not require you to create an account and does not directly ask for your name, postal
+            address, phone number, or email address inside the app.
+          </p>
+        </article>
+
+        <aside class="stack">
+          <section class="panel">
+            <h2>5. Advertising and consent</h2>
+            <p>
+              The app may show Google AdMob ads, including banner, interstitial, and rewarded formats for some
+              gameplay features, such as receiving hints or continuing a session when applicable.
+            </p>
+            <p>
+              When required by applicable law, the app uses Google's consent platform to show a privacy message and
+              record your choices.
+            </p>
+            <p>
+              More information about Google's privacy practices is available here:
+              <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.
+            </p>
+          </section>
+
+          <section class="panel">
+            <h2>6. Crashlytics</h2>
+            <p>
+              The app uses Firebase Crashlytics to receive crash reports and technical error information. This helps
+              improve the stability of the game.
+            </p>
+            <p>
+              Crashlytics may process technical identifiers, device state, and crash-related information to diagnose
+              problems.
+            </p>
+            <p>
+              More information:
+              <a
+                href="https://firebase.google.com/docs/crashlytics"
+                rel="noopener noreferrer"
+                target="_blank"
+              >Firebase Crashlytics</a>.
+            </p>
+          </section>
+
+          <section class="panel">
+            <h2>7. Storage and retention</h2>
+            <p>
+              Game progress and preferences are stored locally on your device while you keep the app installed or until
+              you clear the app data.
+            </p>
+            <p>
+              Data processed by third-party services is retained according to the policies and retention periods
+              defined by those providers.
+            </p>
+          </section>
+
+          <section class="panel">
+            <h2>8. Minors and ad categories</h2>
+            <p>
+              The game's advertising configuration tries to limit sensitive categories, but ad delivery depends on
+              external platforms and cannot guarantee absolute filtering in all cases.
+            </p>
+          </section>
+        </aside>
+      </section>
+
+      <section class="panel" style="margin-top: 18px;">
+        <h2>9. Your choices</h2>
+        <ul>
+          <li>You can clear app data from Android settings.</li>
+          <li>You can uninstall the app at any time.</li>
+          <li>
+            If Google shows privacy or consent options in your region, you can manage them inside the app when they are available.
+          </li>
+        </ul>
+
+        <h2>10. Changes to this policy</h2>
+        <p>
+          This policy may be updated to reflect changes in CrimeGrid Infinite, its technical providers, or legal requirements.
+          The current version will be the one published on this page.
+        </p>
+
+        <p class="footnote">
+          Useful references: Google AdMob, Google User Messaging Platform (UMP), and Firebase Crashlytics.
+        </p>
+      </section>
+    </div>
+  </main>
+  <script>
+    (function () {
+      var titles = {
+        en: "Privacy Policy | CrimeGrid Infinite",
+        es: "Politica de privacidad | CrimeGrid Infinite"
+      };
+      var descriptions = {
+        en: "CrimeGrid Infinite privacy policy: case progress, ads, consent, crash reports, and data stored on your device.",
+        es: "Politica de privacidad de CrimeGrid Infinite: progreso de casos, anuncios, consentimiento, errores de aplicacion y datos guardados en el dispositivo."
+      };
+      var supported = ["en", "es"];
+      var saved = localStorage.getItem("crimegrid-privacy-lang");
+      var browser = ((navigator.language || navigator.userLanguage || "en").split("-")[0] || "en").toLowerCase();
+      var initialLang = supported.indexOf(saved) >= 0 ? saved : (supported.indexOf(browser) >= 0 ? browser : "en");
+      var metaDescription = document.querySelector('meta[name="description"]');
+      var sections = document.querySelectorAll("[data-lang-content]");
+      var buttons = document.querySelectorAll("[data-lang-btn]");
+
+      function applyLanguage(lang) {
+        sections.forEach(function (section) {
+          section.hidden = section.getAttribute("data-lang-content") !== lang;
+        });
+        buttons.forEach(function (button) {
+          button.classList.toggle("active", button.getAttribute("data-lang-btn") === lang);
+          button.setAttribute("aria-pressed", button.getAttribute("data-lang-btn") === lang ? "true" : "false");
+        });
+        document.documentElement.lang = lang;
+        document.title = titles[lang];
+        if (metaDescription) {
+          metaDescription.setAttribute("content", descriptions[lang]);
+        }
+        localStorage.setItem("crimegrid-privacy-lang", lang);
+      }
+
+      buttons.forEach(function (button) {
+        button.addEventListener("click", function () {
+          applyLanguage(button.getAttribute("data-lang-btn"));
+        });
+      });
+
+      applyLanguage(initialLang);
+    })();
+  </script>
+</body>
+</html>
